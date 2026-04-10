@@ -1,0 +1,481 @@
+[ {
+  "isWinnerFlag" : true,
+  "nomination" : "6",
+  "awards" : "Spotlight",
+  "epochtime" : 1775676859,
+  "title" : "Spotlight"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "10",
+  "awards" : "Mad Max: Fury Road",
+  "epochtime" : 1775676859,
+  "title" : "Mad Max: Fury Road"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "12",
+  "awards" : "The Revenant",
+  "epochtime" : 1775676859,
+  "title" : "The Revenant"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "6",
+  "awards" : "Bridge of Spies",
+  "epochtime" : 1775676859,
+  "title" : "Bridge of Spies"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "5",
+  "awards" : "The Big Short",
+  "epochtime" : 1775676859,
+  "title" : "The Big Short"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "4",
+  "awards" : "The Danish Girl",
+  "epochtime" : 1775676859,
+  "title" : "The Danish Girl"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "4",
+  "awards" : "Room",
+  "epochtime" : 1775676859,
+  "title" : "Room"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "Ex Machina",
+  "epochtime" : 1775676859,
+  "title" : "Ex Machina"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "The Hateful Eight",
+  "epochtime" : 1775676859,
+  "title" : "The Hateful Eight"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "Inside Out",
+  "epochtime" : 1775676859,
+  "title" : "Inside Out"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Amy",
+  "epochtime" : 1775676859,
+  "title" : "Amy"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Bear Story",
+  "epochtime" : 1775676859,
+  "title" : "Bear Story"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "A Girl in the River: The Price of Forgiveness",
+  "epochtime" : 1775676860,
+  "title" : "A Girl in the River: The Price of Forgiveness"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Son of Saul",
+  "epochtime" : 1775676860,
+  "title" : "Son of Saul"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Spectre",
+  "epochtime" : 1775676860,
+  "title" : "Spectre"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Stutterer",
+  "epochtime" : 1775676860,
+  "title" : "Stutterer"
+}, {
+  "isWinnerFlag" : true,
+  "nomination" : "6",
+  "awards" : "Spotlight",
+  "epochtime" : 1775676860,
+  "title" : "Spotlight"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "10",
+  "awards" : "Mad Max: Fury Road",
+  "epochtime" : 1775676860,
+  "title" : "Mad Max: Fury Road"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "12",
+  "awards" : "The Revenant",
+  "epochtime" : 1775676860,
+  "title" : "The Revenant"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "6",
+  "awards" : "Bridge of Spies",
+  "epochtime" : 1775676860,
+  "title" : "Bridge of Spies"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "5",
+  "awards" : "The Big Short",
+  "epochtime" : 1775676860,
+  "title" : "The Big Short"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "4",
+  "awards" : "The Danish Girl",
+  "epochtime" : 1775676860,
+  "title" : "The Danish Girl"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "4",
+  "awards" : "Room",
+  "epochtime" : 1775676860,
+  "title" : "Room"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "Ex Machina",
+  "epochtime" : 1775676860,
+  "title" : "Ex Machina"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "The Hateful Eight",
+  "epochtime" : 1775676860,
+  "title" : "The Hateful Eight"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "Inside Out",
+  "epochtime" : 1775676860,
+  "title" : "Inside Out"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Amy",
+  "epochtime" : 1775676860,
+  "title" : "Amy"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Bear Story",
+  "epochtime" : 1775676860,
+  "title" : "Bear Story"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "A Girl in the River: The Price of Forgiveness",
+  "epochtime" : 1775676860,
+  "title" : "A Girl in the River: The Price of Forgiveness"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Son of Saul",
+  "epochtime" : 1775676860,
+  "title" : "Son of Saul"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Spectre",
+  "epochtime" : 1775676860,
+  "title" : "Spectre"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Stutterer",
+  "epochtime" : 1775676860,
+  "title" : "Stutterer"
+}, {
+  "isWinnerFlag" : true,
+  "nomination" : "6",
+  "awards" : "Spotlight",
+  "epochtime" : 1775676860,
+  "title" : "Spotlight"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "10",
+  "awards" : "Mad Max: Fury Road",
+  "epochtime" : 1775676860,
+  "title" : "Mad Max: Fury Road"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "12",
+  "awards" : "The Revenant",
+  "epochtime" : 1775676860,
+  "title" : "The Revenant"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "6",
+  "awards" : "Bridge of Spies",
+  "epochtime" : 1775676860,
+  "title" : "Bridge of Spies"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "5",
+  "awards" : "The Big Short",
+  "epochtime" : 1775676860,
+  "title" : "The Big Short"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "4",
+  "awards" : "The Danish Girl",
+  "epochtime" : 1775676861,
+  "title" : "The Danish Girl"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "4",
+  "awards" : "Room",
+  "epochtime" : 1775676861,
+  "title" : "Room"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "Ex Machina",
+  "epochtime" : 1775676861,
+  "title" : "Ex Machina"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "The Hateful Eight",
+  "epochtime" : 1775676861,
+  "title" : "The Hateful Eight"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "Inside Out",
+  "epochtime" : 1775676861,
+  "title" : "Inside Out"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Amy",
+  "epochtime" : 1775676861,
+  "title" : "Amy"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Bear Story",
+  "epochtime" : 1775676861,
+  "title" : "Bear Story"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "A Girl in the River: The Price of Forgiveness",
+  "epochtime" : 1775676861,
+  "title" : "A Girl in the River: The Price of Forgiveness"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Son of Saul",
+  "epochtime" : 1775676861,
+  "title" : "Son of Saul"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Spectre",
+  "epochtime" : 1775676861,
+  "title" : "Spectre"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Stutterer",
+  "epochtime" : 1775676861,
+  "title" : "Stutterer"
+}, {
+  "isWinnerFlag" : true,
+  "nomination" : "6",
+  "awards" : "Spotlight",
+  "epochtime" : 1775676861,
+  "title" : "Spotlight"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "10",
+  "awards" : "Mad Max: Fury Road",
+  "epochtime" : 1775676861,
+  "title" : "Mad Max: Fury Road"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "12",
+  "awards" : "The Revenant",
+  "epochtime" : 1775676861,
+  "title" : "The Revenant"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "6",
+  "awards" : "Bridge of Spies",
+  "epochtime" : 1775676861,
+  "title" : "Bridge of Spies"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "5",
+  "awards" : "The Big Short",
+  "epochtime" : 1775676861,
+  "title" : "The Big Short"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "4",
+  "awards" : "The Danish Girl",
+  "epochtime" : 1775676861,
+  "title" : "The Danish Girl"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "4",
+  "awards" : "Room",
+  "epochtime" : 1775676861,
+  "title" : "Room"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "Ex Machina",
+  "epochtime" : 1775676861,
+  "title" : "Ex Machina"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "The Hateful Eight",
+  "epochtime" : 1775676861,
+  "title" : "The Hateful Eight"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "Inside Out",
+  "epochtime" : 1775676861,
+  "title" : "Inside Out"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Amy",
+  "epochtime" : 1775676861,
+  "title" : "Amy"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Bear Story",
+  "epochtime" : 1775676861,
+  "title" : "Bear Story"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "A Girl in the River: The Price of Forgiveness",
+  "epochtime" : 1775676861,
+  "title" : "A Girl in the River: The Price of Forgiveness"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Son of Saul",
+  "epochtime" : 1775676861,
+  "title" : "Son of Saul"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Spectre",
+  "epochtime" : 1775676862,
+  "title" : "Spectre"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Stutterer",
+  "epochtime" : 1775676862,
+  "title" : "Stutterer"
+}, {
+  "isWinnerFlag" : true,
+  "nomination" : "6",
+  "awards" : "Spotlight",
+  "epochtime" : 1775676862,
+  "title" : "Spotlight"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "10",
+  "awards" : "Mad Max: Fury Road",
+  "epochtime" : 1775676862,
+  "title" : "Mad Max: Fury Road"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "12",
+  "awards" : "The Revenant",
+  "epochtime" : 1775676862,
+  "title" : "The Revenant"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "6",
+  "awards" : "Bridge of Spies",
+  "epochtime" : 1775676862,
+  "title" : "Bridge of Spies"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "5",
+  "awards" : "The Big Short",
+  "epochtime" : 1775676862,
+  "title" : "The Big Short"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "4",
+  "awards" : "The Danish Girl",
+  "epochtime" : 1775676862,
+  "title" : "The Danish Girl"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "4",
+  "awards" : "Room",
+  "epochtime" : 1775676862,
+  "title" : "Room"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "Ex Machina",
+  "epochtime" : 1775676862,
+  "title" : "Ex Machina"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "The Hateful Eight",
+  "epochtime" : 1775676862,
+  "title" : "The Hateful Eight"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "2",
+  "awards" : "Inside Out",
+  "epochtime" : 1775676862,
+  "title" : "Inside Out"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Amy",
+  "epochtime" : 1775676862,
+  "title" : "Amy"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Bear Story",
+  "epochtime" : 1775676862,
+  "title" : "Bear Story"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "A Girl in the River: The Price of Forgiveness",
+  "epochtime" : 1775676862,
+  "title" : "A Girl in the River: The Price of Forgiveness"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Son of Saul",
+  "epochtime" : 1775676862,
+  "title" : "Son of Saul"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Spectre",
+  "epochtime" : 1775676862,
+  "title" : "Spectre"
+}, {
+  "isWinnerFlag" : false,
+  "nomination" : "1",
+  "awards" : "Stutterer",
+  "epochtime" : 1775676862,
+  "title" : "Stutterer"
+} ]
